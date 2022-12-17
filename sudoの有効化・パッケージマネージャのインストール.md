@@ -33,4 +33,4 @@ jupiter is up todate
 there is nothing to do
 ```
 
-続いて、日本語入力の設定はこちら[こちら](https://github.com/yutabiji/japanize-steamdeck/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%85%A5%E5%8A%9B%E3%81%AE%E8%A8%AD%E5%AE%9A)から
+続いて、[日本語入力の設定](https://github.com/yutabiji/japanize-steamdeck/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%85%A5%E5%8A%9B%E3%81%AE%E8%A8%AD%E5%AE%9A)へ
